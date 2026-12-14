@@ -1,0 +1,20 @@
+{
+  "name": "pyctcdecode",
+  "package": "pyctcdecode",
+  "version": "1.0.0",
+  "title": "مكتبة pyctcdecode للغة APL",
+  "description": "مكتبة pyctcdecode للغة APL. كلمات عربية للغة APL تلف حزمة pyctcdecode.",
+  "entry": "pyctcdecode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyctcdecode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyctcdecode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyctcdecode"
+}
